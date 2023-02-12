@@ -29,12 +29,7 @@
 
 우리 Entasis는 실제 STO 거래소의 기능을 일부 축소하여 상대적으로 기업보다 STO에 대해 접근을 어려워 할 개인 투자자들에게 실제 ST에 투자를 해봄으로써 증권형 토큰에 대해서 더 쉽게 이해하고 접근할 수 있도록 도와주는 STO 거래소 튜토리얼입니다.
 
-## 참여 인원
-- 윤수빈 https://github.com/Russ481-k
-- 백준석 https://github.com/bajnsk
-- 김현태 https://github.com/hyuntae384
-- 박도형 https://github.com/pdhyeong
-
+***
 
 # Index
 - 🏠 [Home](https://github.com/codestates-beb/beb-07-final-entasis/wiki)
@@ -60,3 +55,9 @@
 
 ## Demo
 - 📱 [Go Demo](https://github.com/codestates-beb/beb-07-final-entasis/wiki/Go-Demo)
+
+## 참여 인원
+- 윤수빈 https://github.com/Russ481-k
+- 백준석 https://github.com/bajnsk
+- 김현태 https://github.com/hyuntae384
+- 박도형 https://github.com/pdhyeong
