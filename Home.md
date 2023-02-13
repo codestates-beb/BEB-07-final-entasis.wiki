@@ -33,6 +33,7 @@
 
 우리 Entasis는 실제 STO 거래소의 기능을 일부 축소하여 상대적으로 기업보다 STO에 대해 접근을 어려워 할 개인 투자자들에게 실제 ST에 투자를 해봄으로써 증권형 토큰에 대해서 더 쉽게 이해하고 접근할 수 있도록 도와주는 STO 거래소 튜토리얼입니다.
 
+아래 링크들을 통해 프로젝트에 대한 더 자세한 내용들을 확인하실 수 있습니다!
 
 # Index
 - 🏠 [Home](https://github.com/codestates-beb/beb-07-final-entasis/wiki)
