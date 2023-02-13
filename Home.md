@@ -50,6 +50,7 @@
 ## Tech
 - 🗄 [DB Schema](https://github.com/codestates-beb/beb-07-final-entasis/wiki/DB-Schema)
 - 📋 [API DOC](https://github.com/codestates-beb/beb-07-final-entasis/wiki/API-DOC)
+- 🖲 [SC Plan](https://github.com/codestates-beb/beb-07-final-entasis/wiki/SC-Plan)
 - 🧷 [Architecture](https://github.com/codestates-beb/beb-07-final-entasis/wiki/Architecture)
 - ⭐️ [Tech Stack](https://github.com/codestates-beb/beb-07-final-entasis/wiki/Tech-Stack)
 
