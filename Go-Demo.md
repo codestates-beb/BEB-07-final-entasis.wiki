@@ -1,1 +1,1 @@
-데모 영상 유튜브 링크 : [https://youtu.be/PSVpth7uqb4?t=650](https://youtu.be/PSVpth7uqb4?t=650)
+데모 영상 유튜브 링크 : [https://www.youtube.com/watch?v=0fmODCTVs0g&t=173s)
