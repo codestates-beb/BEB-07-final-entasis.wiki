@@ -56,7 +56,7 @@
 - ⭐️ [Tech Stack](https://github.com/codestates-beb/beb-07-final-entasis/wiki/Tech-Stack)
 
 ## Demo
-- 📱 [Go Demo](https://www.youtube.com/watch?v=0fmODCTVs0g&t=173s)
+- 📱 [Go Demo](https://www.youtube.com/watch?v=0fmODCTVs0g)
 
 ## 참여 인원
 - 윤수빈 https://github.com/Russ481-k
